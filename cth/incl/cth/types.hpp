@@ -19,11 +19,11 @@ namespace cth::inline typ {
     using i32 = std::int32_t;
     using i64 = std::int64_t;
 
-    using uz = std::size_t; ///< type of the `uz` literal
-    using iz = std::make_signed_t<std::size_t>; ///< type of the `z` literal
+    using uz = std::size_t; ///< alias for `std::size_t`
+    using iz = std::make_signed_t<std::size_t>; ///< alias for signed `std::size_t`
 
-    using uaddr = std::uintptr_t; ///< unsigned integer that holds an address
-    using iaddr = std::intptr_t; ///< signed integer that holds an address
+    using uaddr = std::uintptr_t; ///< alias for `std::uintptr_t`
+    using iaddr = std::intptr_t; ///< alias for `std::intptr_t`
 
     using f32 = float;
     using f64 = double;
